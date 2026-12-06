@@ -1,0 +1,26 @@
+/* «О лаунчере»: как было — снег, гирлянда, сценка у ёлки; цвета «Аметист» */
+.about{position:relative;overflow:hidden;min-height:calc(100svh - 110px);display:flex;align-items:center}
+#snow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.garland{position:absolute;top:0;left:0;width:100%;height:64px;pointer-events:none;z-index:2;overflow:hidden}.garland path{fill:none;stroke:#c9b8ff;stroke-opacity:.5;stroke-width:1.5}.garland circle{filter:drop-shadow(0 0 7px currentColor);fill:currentColor;animation:blink 2.4s ease-in-out infinite}.garland rect{fill:#e8bd62}@keyframes blink{50%{opacity:.4}}
+.about .wrap{position:relative;width:min(1500px,100% - 32px);display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.3fr);gap:24px;align-items:center;padding:50px 0 20px}
+.about h1{font-size:clamp(32px,4.2vw,64px);font-weight:900}.about h1 .em{display:block;color:#ffc447;text-shadow:0 0 34px #ff9a2e8c}
+.sub{margin:30px 0 14px;font-size:19px}
+.socs{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:540px}
+.so{--c:139,92,246;position:relative;overflow:hidden;display:flex;align-items:center;gap:14px;padding:21px 20px;border-radius:22px;font-weight:700;border:1px solid rgba(var(--c),.75);background:linear-gradient(135deg,rgba(var(--c),.34),rgba(var(--c),.08));transition:translate .3s cubic-bezier(.3,1.6,.4,1),box-shadow .3s}.so.tg{--c:70,170,240}.so.ds{--c:112,126,242}.so.get{--c:229,107,216;grid-column:1/-1;justify-content:center}
+.so:hover{translate:0 -4px;box-shadow:0 0 38px -6px rgb(var(--c))}
+.so::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(2px 2px at 18% 24%,#fff,transparent),radial-gradient(2px 2px at 82% 30%,#fff,transparent),radial-gradient(1.5px 1.5px at 64% 78%,#fff,transparent),radial-gradient(1.5px 1.5px at 38% 66%,#fff,transparent);animation:blink 3s ease-in-out infinite,drift 7s ease-in-out infinite alternate}@keyframes drift{to{translate:8px -7px}}
+.bi{display:grid;place-items:center;flex:none;width:28px;height:28px}.ico{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.so:hover .ico{animation:blink .8s ease-in-out}
+.welcome{max-width:540px;margin-top:18px;padding:28px;border-radius:28px;background:#1c1833e0;border:1px solid var(--line);box-shadow:0 26px 60px -34px #000}.welcome p{color:var(--mute);margin-top:10px}
+.about h1,.about .sub,.about .socs>a,.about .welcome{animation:enter .7s backwards}.about .sub{animation-delay:.12s}.about .socs>a:nth-child(1){animation-delay:.2s}.about .socs>a:nth-child(2){animation-delay:.28s}.about .socs>a:nth-child(3){animation-delay:.36s}.about .welcome{animation-delay:.46s}
+.view{--u:min(12px,1.12vw);height:calc(var(--u)*50);perspective:1400px;position:relative;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}.view:active{cursor:grabbing}.view.poke{cursor:pointer}
+.view::before{content:"";position:absolute;left:50%;top:48%;width:min(620px,100%);aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle,#8b5cf64d,#e56bd81f 45%,transparent 70%)}
+.view::after{content:"";position:absolute;left:12%;right:12%;bottom:0;height:46px;border-radius:50%;background:radial-gradient(ellipse,#0009,transparent 70%);pointer-events:none}
+.world,.world div{position:absolute;transform-style:preserve-3d}.world{left:50%;top:56%;width:0;height:0}.world .f{backface-visibility:hidden;background-repeat:no-repeat;image-rendering:pixelated}
+.world .angry:not(.on) div,.world .shock:not(.on) div{visibility:hidden}
+.world .star3d.lit .f{background:#fff4b0!important;box-shadow:0 0 14px #ffd36b}
+.score{position:absolute;left:50%;top:0;translate:-50% 0;margin:0;padding:8px 18px;white-space:nowrap;border-radius:30px;border:1px solid #ffcf5c66;background:#18152ae6;font-weight:700;font-size:14px;pointer-events:none;z-index:2}
+.hint{text-align:center;margin-top:8px;color:var(--mute);font-size:14.5px}
+@media(max-width:1000px){.about .wrap{grid-template-columns:minmax(0,1fr)}.view{--u:min(8.5px,1.55vw)}}
+@media(max-width:520px){.socs{grid-template-columns:1fr}.welcome{padding:20px}}
+
+.socs a,.so{color:inherit;text-decoration:none}
