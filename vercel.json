@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/packer",
+      "destination": "/packer.html"
+    },
+    {
+      "source": "/launcher",
+      "destination": "/launcher.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/about.html"
+    }
+  ]
+}
