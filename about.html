@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>О лаунчере — Emberblock</title>
+<meta name="description" content="Привет от EmberBlock: о лаунчере и ссылки на сообщество.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="about.css">
+</head>
+<body class="page-about">
+<header class="top"><div class="wrap bar">
+<a class="logo" href="index.html"><canvas data-slug="" aria-hidden="true"></canvas><span>Ember<b>block</b></span></a>
+<nav class="nav" aria-label="Страницы"><i aria-hidden="true"></i><a href="index.html">Пакер</a><a href="launcher.html">Лаунчер</a><a href="about.html" aria-current="page">О лаунчере</a></nav>
+<div class="right"><a class="soc" href="https://t.me/EmberblockOfficial" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24"><path d="M21 4 3 11l6 2 2 6 3-4 5 4zM9 13l12-9-10 11"/></svg></a><a class="soc" href="https://discord.gg/7KxUAWmafH" target="_blank" rel="noopener" aria-label="Discord"><svg viewBox="0 0 24 24"><path d="M8 7c3-1 5-1 8 0l2 1c2 3 3 6 2.500 9-1.500 1.200-3 1.800-4.500 2l-1-1.800M16 7M8 7 6 8c-2 3-3 6-2.500 9C5 18.200 6.500 18.800 8 19l1-1.800M7 16c3 1.500 7 1.500 10 0M9.500 12h.010M14.500 12h.010"/></svg></a><a class="btn" href="https://github.com/Yuig/emberblock-website/releases/tag/v1.1" target="_blank" rel="noopener">Скачать</a></div>
+</div></header>
+<main>
+<div class="about hero">
+<canvas id="snow" aria-hidden="true"></canvas><svg class="garland" id="garland" aria-hidden="true"></svg>
+<div class="wrap">
+<div>
+<h1>Привет от <span class="em">EmberBlock!</span></h1>
+<h3 class="sub">Мы на связи:</h3>
+<div class="socs"><a class="so tg" href="https://t.me/EmberblockOfficial" target="_blank" rel="noopener"><span class="bi"><svg class="ico" viewBox="0 0 24 24"><path d="M21 4 3 11l6 2 2 6 3-4 5 4zM9 13l12-9-10 11"/></svg></span><span>Наш Телеграм</span></a><a class="so ds" href="https://discord.gg/7KxUAWmafH" target="_blank" rel="noopener"><span class="bi"><svg class="ico" viewBox="0 0 24 24"><path d="M8 7c3-1 5-1 8 0l2 1c2 3 3 6 2.5 9-1.5 1.2-3 1.8-4.5 2l-1-1.8M8 7 6 8c-2 3-3 6-2.500 9C5 18.200 6.500 18.800 8 19l1-1.800M7 16c3 1.500 7 1.500 10 0M9.500 12h.010M14.500 12h.010"/></svg></span><span>Наш Discord</span></a><a class="so get" href="https://github.com/Yuig/emberblock-website/releases/tag/v1.1" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4.500-4.500M12 15l4.500-4.500M4.500 19.500h15"/></svg><span>Скачать лаунчер</span></a></div>
+<div class="box welcome"><h3>Добро пожаловать на наш сайт!</h3>
+<p>EmberBlock — независимый лаунчер Minecraft Java Edition для Windows 10 и 11. Версии игры, загрузчики и моды Modrinth собраны в одном окне.</p>
+<p>Выбирайте версию и загрузчик, а набор модов можно подобрать в Пакере. Заходите в Telegram и Discord. С наступающим 2027!</p></div>
+</div>
+<div>
+<div class="view" id="view" tabindex="0" aria-label="3D-персонаж EmberBlock наряжает ёлку. Enter — напугать, стрелки — повернуть">
+<div class="world" id="world"></div></div>
+<p class="hint">Нажмите на меня 😉 или потяните, чтобы повернуть</p>
+</div></div></div>
+</main>
+<footer><div class="wrap"><span>Emberblock — независимый лаунчер Minecraft Java Edition</span><span>Не связан с Mojang и Microsoft</span></div></footer>
+<script src="slug.js"></script>
+<script src="common.js"></script>
+<script src="snow.js"></script>
+<script src="scene.js"></script>
+</body>
+</html>
