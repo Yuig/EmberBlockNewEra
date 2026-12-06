@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/packer",
-      "destination": "/packer.html"
+      "destination": "/index.html"
     },
     {
       "source": "/launcher",
