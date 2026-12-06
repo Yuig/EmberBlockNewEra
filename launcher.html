@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Лаунчер — Emberblock</title>
+<meta name="description" content="Возможности лаунчера Emberblock.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="launcher.css">
+</head>
+<body class="page-launcher">
+<header class="top"><div class="wrap bar">
+<a class="logo" href="index.html"><canvas data-slug="" aria-hidden="true"></canvas><span>Ember<b>block</b></span></a>
+<nav class="nav" aria-label="Страницы"><i aria-hidden="true"></i><a href="index.html">Пакер</a><a href="launcher.html" aria-current="page">Лаунчер</a><a href="about.html">О лаунчере</a></nav>
+<div class="right"><a class="soc" href="https://t.me/EmberblockOfficial" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24"><path d="M21 4 3 11l6 2 2 6 3-4 5 4zM9 13l12-9-10 11"/></svg></a><a class="soc" href="https://discord.gg/7KxUAWmafH" target="_blank" rel="noopener" aria-label="Discord"><svg viewBox="0 0 24 24"><path d="M8 7c3-1 5-1 8 0l2 1c2 3 3 6 2.500 9-1.500 1.200-3 1.800-4.500 2l-1-1.800M16 7M8 7 6 8c-2 3-3 6-2.500 9C5 18.200 6.500 18.800 8 19l1-1.800M7 16c3 1.500 7 1.500 10 0M9.500 12h.010M14.500 12h.010"/></svg></a><a class="btn" href="https://github.com/Yuig/emberblock-website/releases/tag/v1.1" target="_blank" rel="noopener">Скачать</a></div>
+</div></header>
+<main><div class="pkw">
+<header class="lhero"><span class="kicker">Лаунчер Emberblock</span>
+<h1>Все сборки <em>в одном окне</em></h1>
+<p class="lead">Библиотека, моды с Modrinth и настройки каждой сборки — а рядом магмовый слизняк.</p>
+<p class="soon">Новая версия лаунчера — это промежуточная версия, но если вам понравится, я буду её развивать.</p></header>
+<div class="show">
+<div class="shottabs" role="group" aria-label="Экраны лаунчера">
+<button type="button" class="chip" data-shot="library" data-text="Плитки сборок со значками-слизняками: закрепляй нужные и запускай прямо с плитки." aria-pressed="true">Библиотека</button>
+<button type="button" class="chip" data-shot="build" data-text="У каждой сборки своя страница: контент, файлы, миры, серверы и журнал." aria-pressed="false">Сборка</button>
+<button type="button" class="chip" data-shot="settings" data-text="Профиль, производительность, настройки игры, общие серверы, папки и Java." aria-pressed="false">Настройки</button>
+<button type="button" class="chip" data-shot="splash" data-text="Пока лаунчер просыпается, слизняк ползёт по экрану." aria-pressed="false">Заставка</button></div>
+<div class="screen glass" id="screen"><div class="winbar" aria-hidden="true"><i></i><i></i><i></i><span>Emberblock Launcher</span></div><img id="shot" src="assets/shots/library.png" alt="Экран лаунчера: Библиотека" width="1200" height="760"></div>
+<p class="caption" id="caption" role="status">Плитки сборок со значками-слизняками: закрепляй нужные и запускай прямо с плитки.</p>
+<div class="rider" aria-hidden="true"><canvas data-slug="miner"></canvas></div></div>
+<section class="why reveal"><span class="kicker">Что внутри новой версии</span><div class="feats">
+<article class="feat" style="--c:170,120,255"><b>Сборки</b><p>Vanilla и Fabric, свои значки, закрепление и быстрый запуск.</p></article>
+<article class="feat" style="--c:94,224,138"><b>Моды с Modrinth</b><p>Поиск модов, шейдеров и текстурпаков прямо из сборки.</p></article>
+<article class="feat" style="--c:90,205,255"><b>Порядок в файлах</b><p>Контент, файлы, миры, серверы и журнал каждой сборки на своей странице.</p></article>
+<article class="feat" style="--c:255,190,60"><b>Настройки игры</b><p>Эталонные настройки звука, клавиш и графики для новых сборок.</p></article>
+<article class="feat" style="--c:229,107,216"><b>Бережёт ресурсы</b><p>Когда окно не в фокусе, анимации и 3D-персонаж отключаются.</p></article>
+<article class="feat" style="--c:255,110,115"><b>Официальный вход</b><p>Игра запускается через официальный Minecraft Launcher — там же твой аккаунт.</p></article>
+</div></section>
+</div></main>
+<footer><div class="wrap"><span>Emberblock — независимый лаунчер Minecraft Java Edition</span><span>Не связан с Mojang и Microsoft</span></div></footer>
+<script src="slug.js"></script>
+<script src="common.js"></script>
+<script src="launcher.js"></script>
+</body>
+</html>

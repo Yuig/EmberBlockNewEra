@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="google-site-verification" content="meCf-1il5YswczvK28UrVTooTKRvcoc3">
+<title>Пакер — Emberblock</title>
+<meta name="description" content="Подбор модов с Modrinth и скачивание одним файлом.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="packer.css">
+</head>
+<body class="page-index">
+<header class="top"><div class="wrap bar">
+<a class="logo" href="index.html"><canvas data-slug="" aria-hidden="true"></canvas><span>Ember<b>block</b></span></a>
+<nav class="nav" aria-label="Страницы"><i aria-hidden="true"></i><a href="index.html" aria-current="page">Пакер</a><a href="launcher.html">Лаунчер</a><a href="about.html">О лаунчере</a></nav>
+<div class="right"><a class="soc" href="https://t.me/EmberblockOfficial" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24"><path d="M21 4 3 11l6 2 2 6 3-4 5 4zM9 13l12-9-10 11"/></svg></a><a class="soc" href="https://discord.gg/7KxUAWmafH" target="_blank" rel="noopener" aria-label="Discord"><svg viewBox="0 0 24 24"><path d="M8 7c3-1 5-1 8 0l2 1c2 3 3 6 2.500 9-1.500 1.200-3 1.800-4.500 2l-1-1.800M16 7M8 7 6 8c-2 3-3 6-2.500 9C5 18.200 6.500 18.800 8 19l1-1.800M7 16c3 1.500 7 1.500 10 0M9.500 12h.010M14.500 12h.010"/></svg></a><a class="btn" href="https://github.com/Yuig/emberblock-website/releases/tag/v1.1" target="_blank" rel="noopener">Скачать</a></div>
+</div></header>
+<main><div class="pkw">
+<header class="pkhero">
+<div class="intro"><span class="kicker">Сборщик модов Emberblock</span>
+<h1>Собери свою сборку<br>за <em>пару кликов</em></h1>
+<p class="lead">Выбери направление, загрузчик, версию игры и ядро рендера. Пакер найдёт совместимые моды на Modrinth и соберёт их в один файл.</p></div>
+<div class="pkart"><div class="stage"><div class="wall" id="wall" aria-hidden="true"></div>
+<div class="nest"><p class="say" id="say" role="status"></p><canvas id="chest" role="img" aria-label="Магмовый слизняк выглядывает из сундука"></canvas></div></div>
+<div class="pills"><span class="l-fabric"><i></i>Fabric</span><span class="l-quilt"><i></i>Quilt</span><span class="l-neoforge"><i></i>NeoForge</span><span class="l-forge"><i></i>Forge</span></div>
+<p class="facts"><span>Всё в браузере</span><span>Моды напрямую с Modrinth</span><span>ZIP · .mrpack · CurseForge</span></p></div>
+</header>
+<div class="pkgrid" id="pkgrid">
+<aside class="pbox psteps"><p class="plabel">Шаги</p><ol id="steps6"></ol><div class="pbar"><i id="pfill"></i></div></aside>
+<section class="pbox pmain" id="pane" aria-live="polite"></section>
+<aside class="pbox psum"><div class="sumhead"><h2>Твоя сборка</h2><span id="count"></span></div><div id="sum"></div><div id="sumact"></div>
+<p class="sumnote">Fabric и Quilt: ZIP, .mrpack для Modrinth App и Prism или архив для CurseForge. Forge и NeoForge: пока только ZIP.</p></aside>
+</div>
+<p class="fine">Учитываются зависимости и несовместимости, указанные авторами на Modrinth, но это не гарантирует, что конфликтов не будет. Файлы принадлежат их авторам; соблюдайте лицензии.</p>
+<section class="why reveal"><span class="kicker">Почему удобно</span><div class="feats">
+<article class="feat" style="--c:255,190,60"><b>Всё само</b><p>Обязательные зависимости добавляются вместе с модом.</p></article>
+<article class="feat" style="--c:90,205,255"><b>Прямо с Modrinth</b><p>Файлы берутся у их авторов и проверяются по контрольной сумме.</p></article>
+<article class="feat" style="--c:229,107,216"><b>Три формата</b><p>Для Fabric и Quilt: ZIP, .mrpack или архив для CurseForge.</p></article>
+</div></section>
+</div></main>
+<footer><div class="wrap"><span>Emberblock — независимый лаунчер Minecraft Java Edition</span><span>Не связан с Mojang и Microsoft</span></div></footer>
+<script src="slug.js"></script>
+<script src="common.js"></script>
+<script src="packer.js"></script>
+</body>
+</html>
