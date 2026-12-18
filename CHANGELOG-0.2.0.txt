@@ -1,0 +1,24 @@
+EmberBlock New Era 0.2.0 — UI corrections
+========================================
+
+- Kept the interactive home screen and 3D Steve scene unchanged.
+- Made the custom title bar genuinely transparent by placing it over the full-window animated background; the main interface remains offset below the title bar.
+- Kept the three redesigned window-control icons.
+- Kept the animated Save button for skin changes; selection is previewed first and persisted only after Save.
+- Removed the Kirill personal skin from the selectable skin catalogue. The Kirill face is used only as the creator avatar in Settings > Authors.
+- Reworked Settings > Authors with a pixel-face avatar for Kirill, a Claude-style coral sunburst, and an OpenAI-style interlocking knot mark for ChatGPT.
+
+Known limitation:
+The selected skin is saved and rendered by the launcher, but this release does not inject a local texture into an offline Minecraft session. That needs a separate client-side game component and is not claimed as supported in 0.2.0.
+
+Дополнительная корректировка по замечаниям:
+- Удалён личный скин Кирилла из встроенного каталога «Скины»; изображение лица оставлено только для аватара автора.
+- Имя автора изменено на LXEWUXY.
+- Перерисованы векторные знаки Claude и ChatGPT в карточках авторов.
+- Убрана постоянная подложка у кнопок сворачивания, разворачивания и закрытия; подсветка появляется только при наведении.
+- Старое сохранённое значение личного скина автоматически переключается на Steve.
+
+
+0.1.3
+- Correct SVG content type for author logos.
+- Add launcher-side offline skin injection for Java 17+ without installing a Minecraft mod.

@@ -1,0 +1,4 @@
+Premain-Class: SkinAgent
+Can-Redefine-Classes: false
+Can-Retransform-Classes: false
+
