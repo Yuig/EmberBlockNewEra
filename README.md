@@ -19,4 +19,4 @@ EmberBlock New Era reimagines the way you launch and manage Minecraft. Designed 
 ## 🌐 Website & Downloads
 
 Visit the official website to download the launcher and follow project news:
-https://vercel.app
+https://emberblock.vercel.app/
