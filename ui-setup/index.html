@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'">
+<title>EmberBlock</title>
+<link rel="stylesheet" href="setup.css">
+</head>
+<body data-mode="install">
+<div class="shell">
+  <aside class="art" aria-hidden="true">
+    <div class="embers"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <img class="logo" src="logo.png" alt="">
+    <div class="brand">EmberBlock</div>
+    <div class="tag">New Era</div>
+    <div class="ver" id="ver"></div>
+  </aside>
+
+  <main class="pane">
+    <header class="bar">
+      <div class="drag"></div>
+      <button class="wb" id="min" aria-label="Свернуть"><svg viewBox="0 0 12 12"><path d="M2 6h8"/></svg></button>
+      <button class="wb close" id="cls" aria-label="Закрыть"><svg viewBox="0 0 12 12"><path d="M2.5 2.5l7 7M9.5 2.5l-7 7"/></svg></button>
+    </header>
+
+    <!-- установка -->
+    <section class="screen" id="s-welcome" hidden>
+      <h1>Установка EmberBlock</h1>
+      <p class="lead">Лаунчер Minecraft с помощником Ember AI. Установка займёт меньше минуты и не требует прав администратора.</p>
+      <ul class="chips"><li>Сборки и моды</li><li>Скины и сезонные подарки</li><li>Вход через Telegram</li></ul>
+      <div class="note" id="exist" hidden></div>
+      <footer class="foot"><span></span><button class="btn primary" id="w-next">Далее</button></footer>
+    </section>
+
+    <section class="screen" id="s-options" hidden>
+      <h1>Куда установить?</h1>
+      <label class="lbl" for="dir">Папка установки</label>
+      <div class="pathrow"><input id="dir" type="text" spellcheck="false" autocomplete="off"><button class="btn ghost" id="browse">Обзор…</button></div>
+      <div class="meter" id="space"></div>
+      <div class="err" id="dirErr" hidden></div>
+      <label class="lbl">Ярлыки</label>
+      <label class="switch"><input type="checkbox" id="optDesk" checked><span class="sw"></span><span>На рабочем столе</span></label>
+      <label class="switch"><input type="checkbox" id="optMenu" checked><span class="sw"></span><span>В меню «Пуск»</span></label>
+      <footer class="foot"><button class="btn ghost" id="o-back">Назад</button><button class="btn primary" id="o-go">Установить</button></footer>
+    </section>
+
+    <section class="screen" id="s-progress" hidden>
+      <h1 id="pTitle">Устанавливаю EmberBlock</h1>
+      <div class="big"><span id="pct">0</span><small>%</small></div>
+      <div class="track"><div class="fill" id="bar"></div></div>
+      <div class="plabel" id="plabel">Готовлюсь к установке…</div>
+      <div class="pfile" id="pfile"></div>
+    </section>
+
+    <section class="screen" id="s-done" hidden>
+      <div class="tick"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></div>
+      <h1 id="dTitle">EmberBlock установлен</h1>
+      <p class="lead" id="dText"></p>
+      <ul class="fails warn" id="dWarn" hidden></ul>
+      <label class="switch"><input type="checkbox" id="optLaunch" checked><span class="sw"></span><span>Запустить EmberBlock</span></label>
+      <footer class="foot"><span></span><button class="btn primary" id="d-done">Готово</button></footer>
+    </section>
+
+    <section class="screen" id="s-error" hidden>
+      <div class="tick bad"><svg viewBox="0 0 24 24"><path d="M12 7v6M12 16.5v.5"/></svg></div>
+      <h1>Не получилось</h1>
+      <p class="lead" id="eText"></p>
+      <footer class="foot"><button class="btn ghost" id="e-close">Закрыть</button><button class="btn primary" id="e-retry">Повторить</button></footer>
+    </section>
+
+    <!-- удаление -->
+    <section class="screen" id="u-confirm" hidden>
+      <h1>Удаление EmberBlock</h1>
+      <p class="lead">Лаунчер и все его файлы будут стёрты с этого компьютера. Это нельзя отменить.</p>
+      <ul class="rm">
+        <li><b>Программа</b><small id="uApp"></small><em id="uAppSz">…</em></li>
+        <li id="uDataRow"><b>Настройки, аккаунт, сборки, миры, Java</b><small id="uData"></small><em id="uDataSz">…</em></li>
+        <li><b>Ярлыки и запись в списке программ</b><small>Рабочий стол, меню «Пуск», «Приложения»</small><em></em></li>
+      </ul>
+      <label class="switch"><input type="checkbox" id="uKeep"><span class="sw"></span><span>Оставить мои сборки, миры и настройки</span></label>
+      <label class="switch"><input type="checkbox" id="uGame"><span class="sw"></span><span>Удалить и общую папку Minecraft <small id="uGameSz"></small></span></label>
+      <div class="hint">Папка .minecraft общая с другими лаунчерами, поэтому по умолчанию она остаётся.</div>
+      <footer class="foot"><button class="btn ghost" id="u-cancel">Отмена</button><button class="btn danger" id="u-go">Удалить всё</button></footer>
+    </section>
+
+    <section class="screen" id="u-progress" hidden>
+      <h1>Удаляю EmberBlock</h1>
+      <div class="track"><div class="fill" id="ubar"></div></div>
+      <ol class="steps" id="usteps">
+        <li data-s="stop">Закрываю запущенный лаунчер</li>
+        <li data-s="data">Удаляю данные лаунчера</li>
+        <li data-s="shortcuts">Удаляю ярлыки</li>
+        <li data-s="registry">Убираю из списка программ</li>
+        <li data-s="finish">Готовлю удаление программы</li>
+      </ol>
+    </section>
+
+    <section class="screen" id="u-done" hidden>
+      <div class="tick"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></div>
+      <h1>EmberBlock удалён</h1>
+      <p class="lead" id="uText">Спасибо, что были с нами. Вернуться можно в любой момент: достаточно снова запустить установщик.</p>
+      <ul class="fails" id="uFails" hidden></ul>
+      <footer class="foot"><span></span><button class="btn primary" id="ud-close">Закрыть</button></footer>
+    </section>
+  </main>
+</div>
+<script src="setup.js"></script>
+</body>
+</html>

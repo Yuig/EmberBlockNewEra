@@ -1,0 +1,27 @@
+name = "emberblock-auth"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+[vars]
+BOT_USERNAME = "EmberIDBot"
+DEV_IDS = "8575477136,8228493894"
+
+[[kv_namespaces]]
+binding = "AUTH"
+id = "431c248fb92946c2bdd61637e5e5a34d"
+
+[[durable_objects.bindings]]
+name = "PENDING"
+class_name = "Pending"
+
+[[durable_objects.bindings]]
+name = "PROFILE"
+class_name = "Profile"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Pending"]
+
+[[migrations]]
+tag = "v2"
+new_sqlite_classes = ["Profile"]

@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/(.*)", "destination": "https://emberblock-auth.k91218283.workers.dev/$1" }
+  ]
+}
