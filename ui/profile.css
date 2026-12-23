@@ -1,0 +1,44 @@
+.pf-hero{position:relative;display:flex;align-items:center;gap:26px;padding:28px 32px;margin-bottom:18px;max-width:860px;border-radius:28px;border:1px solid var(--line2);overflow:hidden;background:linear-gradient(135deg,color-mix(in srgb,var(--a) 34%,#0000),color-mix(in srgb,var(--b) 18%,#0000)),linear-gradient(180deg,#ffffff0d,#ffffff04)}
+.pf-glow{position:absolute;right:-60px;top:-80px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--b) 40%,#0000),#0000 70%);pointer-events:none}
+.pf-ava{position:relative;flex:none;width:112px;height:112px;border-radius:22px;overflow:hidden;border:3px solid var(--b);box-shadow:0 10px 30px -10px #000a,0 0 0 6px color-mix(in srgb,var(--b) 18%,#0000)}
+.pf-ava i{position:absolute;left:0;top:0;background-repeat:no-repeat;display:block}
+.pf-id{position:relative;display:flex;flex-direction:column;gap:8px;align-items:flex-start;min-width:0}
+.pf-id h2{margin:0;font-size:34px;line-height:1.1;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.pf-title{padding:5px 14px;border-radius:999px;background:var(--grad);color:#fff;font-weight:800;font-size:13px}
+.pf-id small{color:var(--mut)}
+.pf-count{position:relative;margin-left:auto;text-align:center;padding:12px 18px;border-radius:18px;background:#0003;border:1px solid var(--line)}
+.pf-count b{display:block;font-size:26px}.pf-count small{color:var(--mut)}
+.pf-hint{margin:0 0 12px;color:var(--mut);font-size:13px}
+.pf-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;padding-bottom:16px}
+.pf-badge{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:left;padding:16px;border-radius:18px;border:1px solid var(--line);background:#ffffff08;color:inherit;font:inherit;transition:transform .18s,border-color .18s,background .18s}
+.pf-badge .pf-ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;margin-bottom:6px;background:#ffffff10}
+.pf-badge svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pf-badge b{font-size:15px}.pf-badge small{color:var(--mut);font-size:12px;line-height:1.35}
+.pf-badge em{margin-top:6px;font-style:normal;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.pf-badge:disabled{opacity:.45;filter:grayscale(.8);cursor:not-allowed}
+.pf-badge.got{border-color:var(--line2);background:linear-gradient(160deg,color-mix(in srgb,var(--a) 22%,#0000),#ffffff06)}
+.pf-badge.got .pf-ic{background:var(--grad);color:#fff;box-shadow:0 8px 18px -8px var(--b)}
+.pf-badge.got:hover{transform:translateY(-3px)}
+.pf-badge.cur{border-color:var(--c);box-shadow:0 0 0 2px color-mix(in srgb,var(--c) 40%,#0000)}
+.pf-badge.cur em{color:var(--c)}
+#avatar{cursor:pointer}
+@media(max-width:760px){.pf-hero{flex-direction:column;align-items:flex-start}.pf-count{margin-left:0}}
+
+.pf-badge.dev.got{border-color:#ffc857;background:linear-gradient(160deg,#ffc85733,#ffffff06)}.pf-badge.dev.got .pf-ic{background:linear-gradient(135deg,#ffc857,#ff7a45);color:#2a1300}.pf-badge.dev.got em{color:#ffc857}
+
+.pf-tg{color:var(--mut);font-weight:700}
+
+/* вход через Telegram: QR для телефона */
+.pf-login{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.pf-login .txt{flex:1 1 220px;min-width:0}
+.pf-qr{flex:none;display:grid;place-items:center;padding:5px;border-radius:14px;background:#fff;line-height:0;box-shadow:0 8px 20px -10px #000a}
+.pf-qr svg{width:84px;height:84px;display:block;border-radius:8px}
+.pf-wait{color:var(--a,#c58bff)!important;font-weight:700}
+.wqr{display:grid;place-items:center;width:176px;height:176px;margin:18px auto 4px;padding:8px;box-sizing:border-box;border-radius:20px;background:#fff;line-height:0;box-shadow:0 16px 36px -14px #000c}
+.wqr svg{width:100%;height:100%;display:block}
+.wqr.wait{color:#2b2540;font-weight:700;font-size:13px;line-height:1.3;text-align:center}
+.wbtns{display:flex;gap:10px;align-items:center}
+
+.fr-slug{width:128px;height:auto;aspect-ratio:64/60;image-rendering:pixelated;margin-bottom:4px}
+.fr-note{max-width:460px;color:var(--mut);font-size:14px;line-height:1.5}
+.fr-soon{padding:7px 18px;border-radius:999px;background:var(--grad);color:#fff;font-weight:800;font-size:12px;letter-spacing:.08em}
